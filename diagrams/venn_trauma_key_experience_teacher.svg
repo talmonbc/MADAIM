@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1230" width="900" height="1230" font-family="Liberation Sans, DejaVu Sans, Arial, sans-serif">
+  <rect width="900" height="1230" fill="#ffffff"/>
+
+  <text x="450" y="48" text-anchor="middle" font-size="28" font-weight="700" fill="#1f2937">פציעה חינוכית, חוויית מפתח והפיכה למורה</text>
+  <text x="450" y="80" text-anchor="middle" font-size="17" fill="#4b5563">דיאגרמת ון להמחשת הקבוצה שאנחנו רוצים לחקור</text>
+
+  <!-- set titles -->
+  <text x="200" y="118" text-anchor="middle" font-size="21" font-weight="700" fill="#991b1b">חוו פציעה חינוכית</text>
+  <text x="200" y="143" text-anchor="middle" font-size="21" font-weight="700" fill="#991b1b">(טראומה בבית הספר)</text>
+  <text x="700" y="118" text-anchor="middle" font-size="21" font-weight="700" fill="#1e40af">חוו חוויית מפתח</text>
+  <text x="450" y="778" text-anchor="middle" font-size="21" font-weight="700" fill="#166534">נהיו מורים</text>
+
+  <g transform="translate(0,45)">
+    <circle cx="330" cy="300" r="190" fill="#ef4444" fill-opacity="0.28" stroke="#b91c1c" stroke-width="3"/>
+    <circle cx="570" cy="300" r="190" fill="#3b82f6" fill-opacity="0.28" stroke="#1d4ed8" stroke-width="3"/>
+    <circle cx="450" cy="500" r="190" fill="#22c55e" fill-opacity="0.28" stroke="#15803d" stroke-width="3"/>
+
+    <g font-size="30" font-weight="700" text-anchor="middle" fill="#111827">
+      <text x="250" y="305">1</text>
+      <text x="650" y="305">2</text>
+      <text x="450" y="650">3</text>
+      <text x="450" y="235">4</text>
+      <text x="335" y="470">5</text>
+      <text x="565" y="470">6</text>
+    </g>
+
+    <circle cx="450" cy="372" r="42" fill="#fde047" fill-opacity="0.9" stroke="#a16207" stroke-width="3"/>
+    <text x="450" y="383" text-anchor="middle" font-size="34" font-weight="700" fill="#111827">7</text>
+  </g>
+
+  <!-- legend -->
+  <rect x="40" y="810" width="820" height="385" rx="14" fill="#f9fafb" stroke="#d1d5db" stroke-width="2"/>
+  <g font-size="18" fill="#1f2937">
+    <text x="835" y="848" text-anchor="end"><tspan font-weight="700">1</tspan> – פציעה חינוכית בלבד</text>
+    <text x="835" y="880" text-anchor="end"><tspan font-weight="700">2</tspan> – חוויית מפתח בלבד</text>
+    <text x="835" y="912" text-anchor="end"><tspan font-weight="700">3</tspan> – נהיו מורים, בלי פציעה ובלי חוויית מפתח</text>
+    <text x="835" y="944" text-anchor="end"><tspan font-weight="700">4</tspan> – פציעה + חוויית מפתח, לא נהיו מורים (קבוצת השוואה חשובה)</text>
+    <text x="835" y="976" text-anchor="end"><tspan font-weight="700">5</tspan> – פציעה + נהיו מורים, בלי חוויית מפתח (קבוצת השוואה חשובה)</text>
+    <text x="835" y="1008" text-anchor="end"><tspan font-weight="700">6</tspan> – חוויית מפתח + נהיו מורים, בלי פציעה (קבוצת השוואה חשובה)</text>
+    <text x="835" y="1046" text-anchor="end" font-weight="700" fill="#92400e"><tspan>7</tspan> – שלושתם: הקבוצה שאנחנו רוצים לחקור</text>
+  </g>
+  <line x1="70" y1="1068" x2="830" y2="1068" stroke="#d1d5db" stroke-width="1.5"/>
+  <g font-size="16" fill="#374151">
+    <text x="835" y="1100" text-anchor="end">הגדלים אינם בקנה מידה, ואין לנו נתונים על גודל אף אזור. זו המחשה של ההיגיון בלבד.&#x200F;</text>
+    <text x="835" y="1130" text-anchor="end">אזור 7 הוא חלק מכל אחת משלוש הקבוצות, ולכן לא יכול להיות גדול מהקטנה שבהן.&#x200F;</text>
+    <text x="835" y="1160" text-anchor="end">מדגם רק מאזור 7 מפספס את אזורים 4, 5 ו-6, שחיוניים להשוואה.&#x200F;</text>
+  </g>
+</svg>
